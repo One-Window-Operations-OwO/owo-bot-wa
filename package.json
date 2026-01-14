@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "baileys": "^7.0.0-rc.9",
+    "cors": "^2.8.5",
+    "express": "^5.2.1",
+    "qrcode": "^1.5.4"
+  }
+}
